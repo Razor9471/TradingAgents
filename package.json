@@ -33,14 +33,14 @@
     "typescript": "7.1.2"
   },
   "dependencies": {
-    "@ai-sdk/anthropic": "4.0.128",
+    "@ai-sdk/anthropic": "4.0.129",
     "@ai-sdk/deepseek": "3.0.105",
     "@ai-sdk/google": "4.0.149",
-    "@ai-sdk/openai": "4.0.144",
+    "@ai-sdk/openai": "4.0.145",
     "@ai-sdk/openai-compatible": "3.0.112",
     "@openrouter/ai-sdk-provider": "3.1.0",
-    "ai": "7.1.20",
-    "ajv": "8.20.0",
+    "ai": "7.1.21",
+    "ajv": "8.21.0",
     "chalk": "6.0.1",
     "ink": "8.0.0",
     "marked": "18.4.4",
